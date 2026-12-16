@@ -3,18 +3,22 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "build": "vite build",
-        "dev": "vite",
-        "watch": "vite"
+        "build": "vp build",
+        "dev": "vp dev",
+        "watch": "vp dev"
     },
     "devDependencies": {
         "@tailwindcss/vite": "^4.0.6",
         "concurrently": "^10.0.3",
         "laravel-vite-plugin": "^3.1",
         "tailwindcss": "^4.0.6",
-        "vite": "^8.0.0"
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+        "vite-plus": "1.8.0"
     },
     "optionalDependencies": {
         "@laravel/multiplex": "^0.4.1"
+    },
+    "overrides": {
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
     }
 }
